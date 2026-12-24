@@ -20,4 +20,4 @@ Tenho experiência com BI em Aftersales, em trabalho ligado a Strategy & Transfo
 - LinkedIn: [linkedin.com/in/felipebss](https://www.linkedin.com/in/felipebss)
 - E-mail: felipe.basilio615@gmail.com
 
-*Statistics graduate from IMECC/Unicamp working with data, BI and strategy. Currently studying computational Bayesian statistics in Python.*
+Statistics graduate from IMECC/Unicamp working with data, BI and strategy. Currently studying computational Bayesian statistics in Python.
